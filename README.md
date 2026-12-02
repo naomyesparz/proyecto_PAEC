@@ -1,5 +1,6 @@
 # proyecto_PAEC
 
+
 # Sistema de Registro y Búsqueda de Productos
 
 ## Descripción breve
@@ -30,8 +31,8 @@ Al ejecutar el programa aparece un menú con las siguientes opciones:
 
 El usuario selecciona la opción que desea utilizar y escribe la información solicitada.
 
-### Captura de pantalla
-Aquí se agrega una imagen del programa funcionando.
+## Captura de pantalla
+Agregar una imagen del programa funcionando.
 
 ## Estructura del proyecto
 
@@ -41,10 +42,9 @@ Proyecto_PAEC/
 - capturas/
 
 ## Autor(es)
-- Nombre: Naomy
-- Apellido: __________________
-- Escuela: __________________
-- Grupo: __________________
+- Nombre: Naomy Esparza
+- Escuela: CECyTE
+- Grupo: 304
 
 ## Licencia
 Proyecto realizado con fines educativos como parte del Proyecto Integrador PAEC.
